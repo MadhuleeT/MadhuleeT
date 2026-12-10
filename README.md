@@ -213,7 +213,7 @@ The concept aims to bring together:
     </td>
     <td align="center" width="34%">
       <strong>LinkedIn</strong><br />
-      <sub><code>[LinkedIn URL Placeholder]</code></sub>
+      <sub><code>Coming Soon</code></sub>
     </td>
     <td align="center" width="33%">
       <strong>Personal Portfolio</strong><br />
