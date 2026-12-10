@@ -1,0 +1,118 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 236" width="820" height="236" role="img" aria-label="LeafNote — AI-powered personal study companion concept preview, currently in development">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#070B14"/>
+      <stop offset="55%" stop-color="#0B1221"/>
+      <stop offset="100%" stop-color="#0D192E"/>
+    </linearGradient>
+    <linearGradient id="accentGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38BDF8"/>
+      <stop offset="100%" stop-color="#22D3EE"/>
+    </linearGradient>
+    <radialGradient id="glowOrb" cx="85%" cy="22%" r="48%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#070B14" stop-opacity="0"/>
+    </radialGradient>
+    <clipPath id="cardClip">
+      <rect x="1" y="1" width="818" height="234" rx="16"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#cardClip)">
+    <rect x="0" y="0" width="820" height="236" rx="16" fill="url(#bgGrad)"/>
+    <rect x="0" y="0" width="820" height="236" rx="16" fill="url(#glowOrb)"/>
+
+    <!-- Subtle orbital arcs -->
+    <circle cx="715" cy="40" r="110" fill="none" stroke="#38BDF8" stroke-opacity="0.08" stroke-width="1"/>
+    <circle cx="715" cy="40" r="165" fill="none" stroke="#22D3EE" stroke-opacity="0.06" stroke-width="1" stroke-dasharray="4 6"/>
+
+    <!-- Left Metadata & Concept Column -->
+    <g transform="translate(28, 26)">
+      <!-- Eyebrow pill -->
+      <rect x="0" y="0" width="236" height="24" rx="12" fill="#0F1B33" stroke="#1E3A5F" stroke-width="1"/>
+      <circle cx="14" cy="12" r="3.5" fill="#38BDF8">
+        <animate attributeName="opacity" values="1;0.35;1" dur="2.4s" repeatCount="indefinite"/>
+      </circle>
+      <text x="26" y="15.5" font-family="'Cascadia Code', 'Segoe UI', monospace" font-size="10.5" font-weight="600" fill="#7DD3FC" letter-spacing="0.8">PROJECT 01 · IN DEVELOPMENT</text>
+
+      <!-- Title -->
+      <text x="0" y="64" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif" font-size="30" font-weight="700" fill="#F8FAFC" letter-spacing="-0.4">LeafNote</text>
+      <text x="0" y="88" font-family="'Segoe UI', -apple-system, sans-serif" font-size="13" fill="#94A3B8">AI-Powered Personal Study Companion · Original Concept</text>
+
+      <!-- Four core pillars -->
+      <g transform="translate(0, 112)">
+        <rect x="0" y="0" width="154" height="28" rx="7" fill="#0E1729" stroke="#1E293B" stroke-width="1"/>
+        <circle cx="14" cy="14" r="2.5" fill="#38BDF8"/>
+        <text x="25" y="18" font-family="'Segoe UI', sans-serif" font-size="11.5" fill="#CBD5E1">Digital Note-Taking</text>
+
+        <rect x="164" y="0" width="160" height="28" rx="7" fill="#0E1729" stroke="#1E293B" stroke-width="1"/>
+        <circle cx="178" cy="14" r="2.5" fill="#22D3EE"/>
+        <text x="189" y="18" font-family="'Segoe UI', sans-serif" font-size="11.5" fill="#CBD5E1">Personal Study Library</text>
+
+        <rect x="0" y="36" width="154" height="28" rx="7" fill="#0E1729" stroke="#1E293B" stroke-width="1"/>
+        <circle cx="14" cy="50" r="2.5" fill="#60A5FA"/>
+        <text x="25" y="54" font-family="'Segoe UI', sans-serif" font-size="11.5" fill="#CBD5E1">Study Productivity</text>
+
+        <rect x="164" y="36" width="160" height="28" rx="7" fill="#0E1729" stroke="#1E293B" stroke-width="1"/>
+        <circle cx="178" cy="50" r="2.5" fill="#38BDF8"/>
+        <text x="189" y="54" font-family="'Segoe UI', sans-serif" font-size="11.5" fill="#CBD5E1">AI-Assisted Learning</text>
+      </g>
+    </g>
+
+    <!-- Right Workspace Wireframe Mockup -->
+    <g transform="translate(392, 24)">
+      <rect x="0" y="0" width="400" height="188" rx="12" fill="#080E1B" stroke="#1E293B" stroke-width="1.2"/>
+      <!-- Window top bar -->
+      <rect x="0" y="0" width="400" height="28" rx="12" fill="#0D1526"/>
+      <rect x="0" y="16" width="400" height="12" fill="#0D1526"/>
+      <line x1="0" y1="28" x2="400" y2="28" stroke="#1E293B" stroke-width="1"/>
+      <circle cx="16" cy="14" r="3.2" fill="#334155"/>
+      <circle cx="28" cy="14" r="3.2" fill="#334155"/>
+      <circle cx="40" cy="14" r="3.2" fill="#38BDF8" fill-opacity="0.7"/>
+      <text x="58" y="17.5" font-family="'Cascadia Code', monospace" font-size="9.5" fill="#64748B">leafnote.workspace // concept-build</text>
+
+      <!-- Mini sidebar -->
+      <rect x="10" y="38" width="96" height="140" rx="7" fill="#0B1324" stroke="#172338" stroke-width="1"/>
+      <text x="20" y="56" font-family="'Cascadia Code', monospace" font-size="8.5" fill="#64748B">LIBRARY</text>
+      <rect x="18" y="66" width="80" height="18" rx="4" fill="#13223D" stroke="#2563EB" stroke-opacity="0.4" stroke-width="0.8"/>
+      <text x="26" y="78" font-family="'Segoe UI', sans-serif" font-size="9.5" fill="#E2E8F0">AI &amp; Data Sci</text>
+      <rect x="18" y="90" width="80" height="16" rx="4" fill="none"/>
+      <text x="26" y="101" font-family="'Segoe UI', sans-serif" font-size="9.5" fill="#94A3B8">Algorithms</text>
+      <text x="26" y="121" font-family="'Segoe UI', sans-serif" font-size="9.5" fill="#94A3B8">Study Queue</text>
+      <text x="26" y="141" font-family="'Segoe UI', sans-serif" font-size="9.5" fill="#64748B">Draft Notes</text>
+
+      <!-- Mini note editor -->
+      <rect x="116" y="38" width="166" height="140" rx="7" fill="#0B1324" stroke="#172338" stroke-width="1"/>
+      <!-- Leaf geometric emblem -->
+      <path d="M132 58 C132 51, 140 48, 144 48 C144 54, 140 60, 132 60 Z" fill="url(#accentGrad)" fill-opacity="0.85"/>
+      <line x1="131" y1="61" x2="141" y2="51" stroke="#080E1B" stroke-width="1"/>
+      <text x="150" y="58" font-family="'Segoe UI', sans-serif" font-size="11" font-weight="600" fill="#F1F5F9">Neural Search</text>
+      <rect x="128" y="72" width="136" height="5" rx="2.5" fill="#1E293B"/>
+      <rect x="128" y="84" width="114" height="5" rx="2.5" fill="#1E293B"/>
+      <rect x="128" y="96" width="128" height="5" rx="2.5" fill="#1E293B"/>
+      <rect x="128" y="114" width="142" height="24" rx="5" fill="#0F1C33" stroke="#38BDF8" stroke-opacity="0.3" stroke-width="0.9"/>
+      <text x="136" y="129" font-family="'Cascadia Code', monospace" font-size="8.5" fill="#7DD3FC">✦ Concept: Smart Recall</text>
+      <rect x="128" y="148" width="94" height="5" rx="2.5" fill="#172338"/>
+      <rect x="128" y="159" width="122" height="5" rx="2.5" fill="#172338"/>
+
+      <!-- Mini AI companion panel -->
+      <rect x="292" y="38" width="98" height="140" rx="7" fill="#0B1324" stroke="#1E3A5F" stroke-width="1"/>
+      <text x="302" y="56" font-family="'Cascadia Code', monospace" font-size="8.5" fill="#38BDF8">COMPANION</text>
+      <circle cx="341" cy="96" r="22" fill="none" stroke="#38BDF8" stroke-opacity="0.25" stroke-width="1"/>
+      <circle cx="341" cy="96" r="14" fill="none" stroke="#22D3EE" stroke-opacity="0.45" stroke-width="1" stroke-dasharray="3 3">
+        <animateTransform attributeName="transform" type="rotate" from="0 341 96" to="360 341 96" dur="10s" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="341" cy="96" r="5" fill="#38BDF8">
+        <animate attributeName="r" values="4.5;6;4.5" dur="2.6s" repeatCount="indefinite"/>
+      </circle>
+      <text x="303" y="140" font-family="'Segoe UI', sans-serif" font-size="9" fill="#94A3B8">Structured</text>
+      <text x="303" y="153" font-family="'Segoe UI', sans-serif" font-size="9" fill="#94A3B8">Study Flow</text>
+      <rect x="303" y="162" width="76" height="4" rx="2" fill="#1E293B"/>
+      <rect x="303" y="162" width="46" height="4" rx="2" fill="url(#accentGrad)">
+        <animate attributeName="width" values="32;56;32" dur="4s" repeatCount="indefinite"/>
+      </rect>
+    </g>
+  </g>
+
+  <rect x="0.75" y="0.75" width="818.5" height="234.5" rx="16" fill="none" stroke="#1E293B" stroke-width="1.5"/>
+</svg>

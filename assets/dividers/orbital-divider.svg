@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 28" width="880" height="28" role="img" aria-label="Orbital section divider">
+  <defs>
+    <linearGradient id="trackGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0"/>
+      <stop offset="20%" stop-color="#334155" stop-opacity="0.45"/>
+      <stop offset="50%" stop-color="#38BDF8" stop-opacity="0.7"/>
+      <stop offset="80%" stop-color="#334155" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="pulseGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#67E8F9" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+
+  <line x1="20" y1="14" x2="860" y2="14" stroke="url(#trackGrad)" stroke-width="1"/>
+
+  <rect x="-120" y="13.2" width="120" height="1.6" fill="url(#pulseGrad)" rx="0.8">
+    <animate attributeName="x" from="-120" to="880" dur="5.5s" repeatCount="indefinite"/>
+  </rect>
+
+  <g transform="translate(440, 14)">
+    <circle cx="0" cy="0" r="8" fill="none" stroke="#38BDF8" stroke-opacity="0.35" stroke-width="1" stroke-dasharray="3 3">
+      <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="14s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="0" cy="0" r="3" fill="#38BDF8"/>
+    <circle cx="-18" cy="0" r="1.3" fill="#64748B"/>
+    <circle cx="18" cy="0" r="1.3" fill="#64748B"/>
+  </g>
+</svg>

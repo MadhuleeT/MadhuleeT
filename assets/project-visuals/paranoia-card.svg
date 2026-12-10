@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 236" width="820" height="236" role="img" aria-label="Paranoia — Team psychological horror escape game project at GameNexis">
+  <defs>
+    <linearGradient id="pBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#05070E"/>
+      <stop offset="60%" stop-color="#0A101F"/>
+      <stop offset="100%" stop-color="#111827"/>
+    </linearGradient>
+    <radialGradient id="pRadarGlow" cx="78%" cy="50%" r="45%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.13"/>
+      <stop offset="100%" stop-color="#05070E" stop-opacity="0"/>
+    </radialGradient>
+    <clipPath id="pClip">
+      <rect x="1" y="1" width="818" height="234" rx="16"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#pClip)">
+    <rect x="0" y="0" width="820" height="236" rx="16" fill="url(#pBg)"/>
+    <rect x="0" y="0" width="820" height="236" rx="16" fill="url(#pRadarGlow)"/>
+
+    <!-- Left Text & Metadata -->
+    <g transform="translate(28, 26)">
+      <rect x="0" y="0" width="246" height="24" rx="12" fill="#0F172A" stroke="#334155" stroke-width="1"/>
+      <circle cx="14" cy="12" r="3.5" fill="#22D3EE"/>
+      <text x="26" y="15.5" font-family="'Cascadia Code', monospace" font-size="10.5" font-weight="600" fill="#94A3B8" letter-spacing="0.8">PROJECT 02 · TEAM @ GAMENEXIS</text>
+
+      <text x="0" y="64" font-family="'Segoe UI', -apple-system, sans-serif" font-size="30" font-weight="700" fill="#F8FAFC" letter-spacing="1.2">PARANOIA</text>
+      <text x="0" y="88" font-family="'Segoe UI', -apple-system, sans-serif" font-size="13" fill="#94A3B8">First-Person Psychological Horror Escape · Grandview Mall</text>
+
+      <!-- 7 Stages Indicator -->
+      <text x="0" y="116" font-family="'Cascadia Code', monospace" font-size="10" fill="#64748B" letter-spacing="0.8">STORY PROGRESSION · 7 STAGES</text>
+      <g transform="translate(8, 134)">
+        <line x1="0" y1="0" x2="240" y2="0" stroke="#1E293B" stroke-width="2"/>
+        <circle cx="0" cy="0" r="8" fill="#0B1221" stroke="#38BDF8" stroke-width="1.5"/>
+        <text x="0" y="3" text-anchor="middle" font-family="'Cascadia Code', monospace" font-size="8.5" font-weight="600" fill="#E2E8F0">1</text>
+        <circle cx="40" cy="0" r="8" fill="#0B1221" stroke="#38BDF8" stroke-width="1.5"/>
+        <text x="40" y="3" text-anchor="middle" font-family="'Cascadia Code', monospace" font-size="8.5" font-weight="600" fill="#E2E8F0">2</text>
+        <circle cx="80" cy="0" r="8" fill="#0B1221" stroke="#38BDF8" stroke-width="1.5"/>
+        <text x="80" y="3" text-anchor="middle" font-family="'Cascadia Code', monospace" font-size="8.5" font-weight="600" fill="#E2E8F0">3</text>
+        <circle cx="120" cy="0" r="8" fill="#0B1221" stroke="#22D3EE" stroke-width="1.5"/>
+        <text x="120" y="3" text-anchor="middle" font-family="'Cascadia Code', monospace" font-size="8.5" font-weight="600" fill="#E2E8F0">4</text>
+        <circle cx="160" cy="0" r="8" fill="#0B1221" stroke="#64748B" stroke-width="1.5"/>
+        <text x="160" y="3" text-anchor="middle" font-family="'Cascadia Code', monospace" font-size="8.5" font-weight="600" fill="#CBD5E1">5</text>
+        <circle cx="200" cy="0" r="8" fill="#0B1221" stroke="#64748B" stroke-width="1.5"/>
+        <text x="200" y="3" text-anchor="middle" font-family="'Cascadia Code', monospace" font-size="8.5" font-weight="600" fill="#CBD5E1">6</text>
+        <circle cx="240" cy="0" r="8" fill="#0B1221" stroke="#94A3B8" stroke-width="1.5"/>
+        <text x="240" y="3" text-anchor="middle" font-family="'Cascadia Code', monospace" font-size="8.5" font-weight="600" fill="#F8FAFC">7</text>
+      </g>
+
+      <!-- Equal Team Credit Pill -->
+      <text x="0" y="164" font-family="'Cascadia Code', monospace" font-size="8.6" fill="#64748B">TEAM: MADHULEE TAMBAT · MAYANK YENUGWAR · DEVASHREE RATHOD · PREET RATHI</text>
+      <text x="0" y="183" font-family="'Segoe UI', sans-serif" font-size="11.5" fill="#7DD3FC">Exploration · Puzzles · Psychological Horror · Entity Encounters</text>
+    </g>
+
+    <!-- Right Atmospheric Wireframe Corridor & Entity Radar -->
+    <g transform="translate(508, 22)">
+      <rect x="0" y="0" width="284" height="192" rx="12" fill="#060A13" stroke="#1E293B" stroke-width="1.2"/>
+
+      <!-- Perspective corridor wireframe -->
+      <g stroke="#1E3A5F" stroke-width="1" fill="none">
+        <rect x="24" y="28" width="236" height="136" rx="4" stroke-opacity="0.55"/>
+        <rect x="56" y="48" width="172" height="96" stroke-opacity="0.6"/>
+        <rect x="88" y="68" width="108" height="56" stroke-opacity="0.7"/>
+        <rect x="116" y="82" width="52" height="28" stroke="#38BDF8" stroke-opacity="0.45"/>
+        <line x1="24" y1="28" x2="116" y2="82" stroke-opacity="0.45"/>
+        <line x1="260" y1="28" x2="168" y2="82" stroke-opacity="0.45"/>
+        <line x1="24" y1="164" x2="116" y2="110" stroke-opacity="0.45"/>
+        <line x1="260" y1="164" x2="168" y2="110" stroke-opacity="0.45"/>
+      </g>
+
+      <!-- Subtle horizontal scan bar -->
+      <rect x="24" y="28" width="236" height="2" fill="#38BDF8" fill-opacity="0.35">
+        <animate attributeName="y" values="30;160;30" dur="5s" repeatCount="indefinite"/>
+      </rect>
+
+      <!-- Entity silhouette / signal ping -->
+      <circle cx="142" cy="96" r="14" fill="none" stroke="#38BDF8" stroke-opacity="0.45" stroke-width="1">
+        <animate attributeName="r" values="6;24" dur="3s" repeatCount="indefinite"/>
+        <animate attributeName="stroke-opacity" values="0.65;0" dur="3s" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="142" cy="96" r="3" fill="#67E8F9">
+        <animate attributeName="opacity" values="1;0.3;1" dur="1.8s" repeatCount="indefinite"/>
+      </circle>
+
+      <!-- HUD overlay corners -->
+      <text x="16" y="17" font-family="'Cascadia Code', monospace" font-size="8.5" fill="#64748B">LOC // GRANDVIEW_MALL</text>
+      <text x="202" y="17" font-family="'Cascadia Code', monospace" font-size="8.5" fill="#38BDF8">CAM 07 · REC</text>
+      <text x="16" y="182" font-family="'Cascadia Code', monospace" font-size="8.5" fill="#475569">ENTITY PROXIMITY: UNKNOWN</text>
+    </g>
+  </g>
+
+  <rect x="0.75" y="0.75" width="818.5" height="234.5" rx="16" fill="none" stroke="#1E293B" stroke-width="1.5"/>
+</svg>

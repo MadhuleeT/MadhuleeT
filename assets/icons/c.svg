@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 96 104" width="96" height="104" role="img" aria-label="C">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0B1221"/>
+      <stop offset="100%" stop-color="#070B14"/>
+    </linearGradient>
+    <linearGradient id="topHighlight" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#60A5FA" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#60A5FA" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#60A5FA" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <rect x="1" y="1" width="94" height="102" rx="14" fill="url(#bg)" stroke="#1E293B" stroke-width="1.2"/>
+  <line x1="16" y1="1.5" x2="80" y2="1.5" stroke="url(#topHighlight)" stroke-width="1.5"/>
+  <g transform="translate(48, 41)">
+    <polygon points="0,-21 18.2,-10.5 18.2,10.5 0,21 -18.2,10.5 -18.2,-10.5" fill="#1D4ED8" stroke="#60A5FA" stroke-width="1.2"/>
+        <polygon points="0,-21 18.2,-10.5 18.2,10.5 0,21" fill="#1E40AF" fill-opacity="0.65"/>
+        <path d="M 8,-7 A 10.5,10.5 0 1 0 8,7" fill="none" stroke="#F8FAFC" stroke-width="4.4" stroke-linecap="round"/>
+  </g>
+  <text x="48" y="88" text-anchor="middle" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif" font-size="11.5" font-weight="600" fill="#CBD5E1" letter-spacing="0.2">C</text>
+</svg>
