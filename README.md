@@ -213,7 +213,7 @@ The concept aims to bring together:
     </td>
     <td align="center" width="34%">
       <strong>LinkedIn</strong><br />
-      <sub><code>Coming Soon</code></sub>
+      <sub><a href="https://www.linkedin.com/in/madhulee-tambat-a4b2a4382/">linkedin.com/in/madhulee-tambat-a4b2a4382</a></sub>
     </td>
     <td align="center" width="33%">
       <strong>Personal Portfolio</strong><br />
